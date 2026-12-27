@@ -138,7 +138,7 @@ section{padding:clamp(4rem,8vw,6.5rem) 0;position:relative}
 .card.sand{background:var(--sand);border-color:var(--sand)}
 .card.sand p{color:#3B2A2B}
 .card.wine{background:var(--wine);border-color:var(--wine);color:#F6E9E2}
-.card.wine h3{color:#fff}.card.wine p{color:#EBD5CB}.card.wine .link{color:#fff}
+.card.wine h3{color:#fff}.card.wine .kicker{color:#E9C3AF}.card.wine p{color:#EBD5CB}.card.wine .link{color:#fff}
 .card .link{margin-top:1rem}
 .card .num{font-family:var(--serif);font-size:2rem;color:var(--rust);line-height:1;display:block;margin-bottom:.6rem}
 .card .kicker{display:block;font:700 .75rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin-bottom:.8rem}
